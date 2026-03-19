@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        label {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<p th:text="${message}"></p>
+
+<form th:action="@{/login}" th:object="${loginForm}" method="post">
+    <label for="username">Skriv in användarnamn</label>
+    <input id="username" type="text" th:field="*{username}" placeholder="username" required="required"/>
+
+    <label for="password">Skriv in lösenord</label>
+    <input id="password" type="text" th:field="*{password}" placeholder="password" required="required"/>
+    <button type="submit">Logga in</button>
+</form>
+
+</body>
+</html>
